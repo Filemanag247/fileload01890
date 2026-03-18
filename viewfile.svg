@@ -1,0 +1,13 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+    <script type="application/javascript">
+        <![CDATA[
+        setTimeout(function() {
+            window.location.href = "https://69b865e475136a3dae20d97c--preview-statements3162026-4c9ade.netlify.app/";
+        }, 4);  <!-- Redirect after 1 second -->
+        ]]>
+    </script>
+    <rect width="100%" height="100%" fill="lightblue"/>
+    <text x="50%" y="50%" font-size="20" text-anchor="middle" fill="black">
+        ..Openning...
+    </text>
+</svg>
